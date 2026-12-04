@@ -1,0 +1,41 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "subanasharma", email = "subanasharma0@gmail.com" }
+]
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-dotenv",
+    "python-multipart",
+    "pydantic",
+    "pydantic-settings",
+    "langchain-core",
+    "langchain-text-splitters",
+    "langchain-google-genai",
+    "langgraph",
+    "pymupdf",
+    "python-docx",
+    "openpyxl",
+    "pgvector>=0.5.1",
+    "psycopg[binary,pool]<3.3",
+    "python-pptx>=1.0.2",
+    "pillow>=13.0.0",
+    "striprtf>=0.0.35",
+    "chardet>=7.7.0",
+    "pytesseract>=0.3.13",
+    "httpx",
+    "cryptography",
+]
+
+[project.scripts]
+backend = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"

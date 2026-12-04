@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "patra-key",
+      "description": "Patra Bot API key (starts with patra_)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "patra": {
+      "type": "http",
+      "url": "http://localhost:8000/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:patra-key}"
+      }
+    }
+  }
+}
